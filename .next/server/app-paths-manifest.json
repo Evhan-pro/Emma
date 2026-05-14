@@ -1,0 +1,10 @@
+{
+  "/focus/page": "app/focus/page.js",
+  "/page": "app/page.js",
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/projets/page": "app/projets/page.js",
+  "/a-propos/page": "app/a-propos/page.js",
+  "/api/about/route": "app/api/about/route.js",
+  "/admin/design/page": "app/admin/design/page.js",
+  "/admin/a-propos/page": "app/admin/a-propos/page.js"
+}
